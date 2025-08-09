@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, inital-scale=1.0">
+<title>Student Detail Form</title>
+<style>
+body{
+font-family: Arial, sans-serif;
+background-color: #f4f6f8;
+display:flex;
+justify-content: center;
+align-items: cetner;
+min-height:100vh;
+}
+.form-container{
+background: white;
+padding: 20px 24px;
+border-radius: 10px;
+box-shadow: 0px 4px 9px rgba(0,0,0,0.1);
+width: 355px;
+}
+h2{
+text-align:center;
+color:#333333;
+}
+label{
+font-weight: bold;
+margin-top: 12px;
+display:block;
+}
+input,select{
+width:100%;
+padding:7px;
+margin-top: 6px;
+border-radius:4px;
+border:1px solid #cccccc;
+}
+.radio-group, .checkbox-group{
+margin-top:4px;
+}
+button{
+width: 100%;
+background-color: #4CAF51;
+color:white;
+padding:9px;
+border:none;
+border-radius:4px;
+margin-top:14px;
+cursor:pointer;
+font-size:15px;
+}
+button:hover{
+background-color:#45a050;
+}
+.output{
+margin-top:19px;
+padding:9px;
+background: #e8f5ea;
+border-radius:4px;
+font-size:13.5px;
+}
+</style>
+</head>
+<body>
+<div class="form-container">
+<h2>Student Details</h2>
+<form id="studentForm">
+<label>Name :</label>
+<input type="text" id="name" required>
+<label>Gender</label>
+<div class="radio-group">
+<input type="radio" name="gender" value="Male" required> Male
+<input type="radio" name="gender" value="Female"> Female
+<input type="radio" name="gender" value="Other"> Other
+</div>
+<label>Department:</label>
+<select id="department" required>
+<option value="">Select Department</option>
+<option>Computer Sc.</option>
+<option>Electrnics</option>
+<option>Mechanical</option>
+<option>Civil</option>
+</select>
+<label>Year:</label>
+<select id="year" required>
+<option value="">Select Year</option>
+<option>First</option>
+<option>Second</option>
+<option>Third</option>
+<option>Fourth</option>
+</select>
+<label>Roll No</label>
+<input type="text" id="rollno" required>
+<label>Hostel:</label>
+<div class="radio-group">
+<input type="radio" name="hostel" value="Yes" required> Yes
+<input type="radio" name="hostel" value="No"> No
+</div>
+<button type="submit">Sumbit</button>
+</form>
+<div class="output" id="output"></div>
+</div>
+</body>
+</html>
